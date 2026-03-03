@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000000;
+    color: #fdfdfd;
+}
+
+header {
+    background: #000000;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+.encabezado {
+    display: flex;          /* Pone logo y texto en línea */
+    align-items: center;    /* Centra verticalmente */
+    justify-content: center;/* Centra todo */
+    gap: 15px;              /* Espacio entre logo y texto */
+}
+
+.logo {
+    width: 220px;
+}
+
+nav {
+    background: #08efff;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #030303;
+}
+
+.perfil {
+    display: flex;              
+    align-items: last baseline;       
+    justify-content: center;    
+    gap: 20px;                  
+    padding: 40px;
+}
+.perfil img {
+    width: 150px;
+    border-radius: 50%;     
+}
+.perfil img {
+    width: 250px;
+    border-radius: 10%;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Animación */
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 18px;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+}

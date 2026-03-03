@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>3° Bimestre</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <img src="img/logo.pnj.png" alt="Logo Instituto" class="logo">
+    <h1>3° Bimestre</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="bimestre1.html">1° Bimestre</a>
+    <a href="bimestre2.html">2° Bimestre</a>
+    <a href="bimestre3.html">3° Bimestre</a>
+    <a href="bimestre4.html">4° Bimestre</a>
+</nav>
+
+<section class="contenedor">
+
+    <!-- Área de Círculo -->
+    <div class="card">
+        <h3>Ejercicio 1: Área de Círculo</h3>
+        <input type="number" id="radio" placeholder="Radio">
+        <button onclick="areaCirculo()">Calcular</button>
+        <p id="resultadoCirculo"></p>
+    </div>
+
+    <!-- Área de Triángulo -->
+    <div class="card">
+        <h3>Ejercicio 2: Área de Triángulo</h3>
+        <input type="number" id="baseTri" placeholder="Base">
+        <input type="number" id="alturaTri" placeholder="Altura">
+        <button onclick="areaTriangulo()">Calcular</button>
+        <p id="resultadoTriangulo"></p>
+    </div>
+
+    <!-- Teorema de Pitágoras -->
+    <div class="card">
+        <h3>Ejercicio 3: Teorema de Pitágoras</h3>
+        <input type="number" id="catetoA" placeholder="Cateto A">
+        <input type="number" id="catetoB" placeholder="Cateto B">
+        <button onclick="pitagoras()">Calcular</button>
+        <p id="resultadoPitagoras"></p>
+    </div>
+
+    <!-- Conversor -->
+    <div class="card">
+        <h3>Ejercicio 4: Metros a Kilómetros</h3>
+        <input type="number" id="metros" placeholder="Metros">
+        <button onclick="convertirMetros()">Convertir</button>
+        <p id="resultadoConversion"></p>
+    </div>
+
+</section>
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

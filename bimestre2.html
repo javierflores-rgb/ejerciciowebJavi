@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>2° Bimestre</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <img src="img/logo.pnj.png" alt="Logo Instituto" class="logo">
+    <h1>2° Bimestre</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="bimestre1.html">1° Bimestre</a>
+    <a href="bimestre2.html">2° Bimestre</a>
+    <a href="bimestre3.html">3° Bimestre</a>
+    <a href="bimestre4.html">4° Bimestre</a>
+</nav>
+
+<section class="contenedor">
+
+    <!-- Potencia -->
+    <div class="card">
+        <h3>Ejercicio 1: Potencia</h3>
+        <input type="number" id="base" placeholder="Base">
+        <input type="number" id="exponente" placeholder="Exponente">
+        <button onclick="calcularPotencia()">Calcular</button>
+        <p id="resultadoPotencia"></p>
+    </div>
+
+    <!-- Raíz Cuadrada -->
+    <div class="card">
+        <h3>Ejercicio 2: Raíz Cuadrada</h3>
+        <input type="number" id="numeroRaiz" placeholder="Número">
+        <button onclick="calcularRaiz()">Calcular</button>
+        <p id="resultadoRaiz"></p>
+    </div>
+
+    <!-- Promedio -->
+    <div class="card">
+        <h3>Ejercicio 3: Promedio</h3>
+        <input type="number" id="prom1" placeholder="Número 1">
+        <input type="number" id="prom2" placeholder="Número 2">
+        <input type="number" id="prom3" placeholder="Número 3">
+        <button onclick="calcularPromedio()">Calcular</button>
+        <p id="resultadoPromedio"></p>
+    </div>
+
+    <!-- Porcentaje -->
+    <div class="card">
+        <h3>Ejercicio 4: Porcentaje</h3>
+        <input type="number" id="cantidad" placeholder="Cantidad">
+        <input type="number" id="porcentaje" placeholder="Porcentaje %">
+        <button onclick="calcularPorcentaje()">Calcular</button>
+        <p id="resultadoPorcentaje"></p>
+    </div>
+
+</section>
+
+
+<script src="js/script.js"></script>
+</body>
+</html>

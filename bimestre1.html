@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>1° Bimestre</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <img src="img/logo.pnj.png" alt="Logo Instituto" class="logo">
+    <h1>1° Bimestre</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="bimestre1.html">1° Bimestre</a>
+    <a href="bimestre2.html">2° Bimestre</a>
+    <a href="bimestre3.html">3° Bimestre</a>
+    <a href="bimestre4.html">4° Bimestre</a>
+</nav>
+
+<section class="contenedor">
+
+    <!-- Ejercicio 1 -->
+    <div class="card">
+        <h3>Ejercicio 1: Suma</h3>
+        <input type="number" id="suma1" placeholder="Número 1">
+        <input type="number" id="suma2" placeholder="Número 2">
+        <button onclick="sumar()">Calcular</button>
+        <p id="resultadoSuma"></p>
+    </div>
+
+    <!-- Ejercicio 2 -->
+    <div class="card">
+        <h3>Ejercicio 2: Resta</h3>
+        <input type="number" id="resta1" placeholder="Número 1">
+        <input type="number" id="resta2" placeholder="Número 2">
+        <button onclick="restar()">Calcular</button>
+        <p id="resultadoResta"></p>
+    </div>
+
+    <!-- Ejercicio 3 -->
+    <div class="card">
+        <h3>Ejercicio 3: Multiplicación</h3>
+        <input type="number" id="multi1" placeholder="Número 1">
+        <input type="number" id="multi2" placeholder="Número 2">
+        <button onclick="multiplicar()">Calcular</button>
+        <p id="resultadoMulti"></p>
+    </div>
+
+    <!-- Ejercicio 4 -->
+    <div class="card">
+        <h3>Ejercicio 4: División</h3>
+        <input type="number" id="div1" placeholder="Número 1">
+        <input type="number" id="div2" placeholder="Número 2">
+        <button onclick="dividir()">Calcular</button>
+        <p id="resultadoDiv"></p>
+    </div>
+
+</section>
+<script src="js/script.js"></script>
+</body>
+</html>

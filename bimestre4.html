@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>4° Bimestre</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <img src="img/logo.pnj.png" alt="Logo Instituto" class="logo">
+    <h1>4° Bimestre</h1>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="bimestre1.html">1° Bimestre</a>
+    <a href="bimestre2.html">2° Bimestre</a>
+    <a href="bimestre3.html">3° Bimestre</a>
+    <a href="bimestre4.html">4° Bimestre</a>
+</nav>
+
+<section class="contenedor">
+
+    <!-- Ecuación Lineal -->
+    <div class="card">
+        <h3>Ejercicio 1: Ecuación Lineal (ax + b = 0)</h3>
+        <input type="number" id="coefA" placeholder="Valor de a">
+        <input type="number" id="coefB" placeholder="Valor de b">
+        <button onclick="resolverEcuacion()">Resolver</button>
+        <p id="resultadoEcuacion"></p>
+    </div>
+
+    <!-- Tabla de multiplicar -->
+    <div class="card">
+        <h3>Ejercicio 2: Tabla de Multiplicar</h3>
+        <input type="number" id="numeroTabla" placeholder="Número">
+        <button onclick="generarTabla()">Generar</button>
+        <div id="resultadoTabla"></div>
+    </div>
+
+    <!-- Mini Calculadora Científica -->
+    <div class="card">
+        <h3>Ejercicio 3: Mini Calculadora Científica</h3>
+        <input type="number" id="numCientifico" placeholder="Número">
+        <button onclick="cuadrado()">x²</button>
+        <button onclick="raiz()">√</button>
+        <button onclick="logaritmo()">log</button>
+        <p id="resultadoCientifico"></p>
+    </div>
+
+    <!-- Número Aleatorio -->
+    <div class="card">
+        <h3>Ejercicio 4: Número Aleatorio</h3>
+        <input type="number" id="min" placeholder="Mínimo">
+        <input type="number" id="max" placeholder="Máximo">
+        <button onclick="numeroAleatorio()">Generar</button>
+        <p id="resultadoAleatorio"></p>
+    </div>
+
+</section>
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
